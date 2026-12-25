@@ -8,4 +8,4 @@ Industrial sewing technologist building open-source tools to make sewing automat
 
 ## Contact
 
-- Telegram: [@texmatika](https://t.me/texmatika)
+- Telegram: [@texmatika](https://t.me/texmatika) (RU)
